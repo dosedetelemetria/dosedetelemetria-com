@@ -463,9 +463,7 @@ export const productData: Product[] = [
         ]
       }
     ],
-    price: "R$ 1.677,90",
-    originalPrice: "R$ 2.397,00",
-    discount: { percentage: 30, label: "até 4/12", couponCode: "CYBER30" },
+    price: "R$ 2.397,00",
     ctaText: "Matricule-se",
     ctaLink: "https://app.telemetrydrops.com/courses/trilha-otel-pt-br",
     available: true,
